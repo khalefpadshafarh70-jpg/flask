@@ -37,6 +37,20 @@ uv sync
 vercel dev
 ```
 
+## Vercel Web Analytics
+
+This project includes Vercel Web Analytics for tracking page views and user interactions. To enable analytics:
+
+1. Go to your [Vercel Dashboard](https://vercel.com/dashboard)
+2. Select your project
+3. Navigate to the **Analytics** tab in the sidebar
+4. Click the **Enable Web Analytics** button
+5. Deploy your project (or redeploy if already deployed)
+
+Once enabled, analytics data will be available in your project's Analytics dashboard. The analytics script is automatically loaded from `/_vercel/insights/script.js` when deployed to Vercel.
+
+For more information, see the [Vercel Web Analytics documentation](https://vercel.com/docs/analytics).
+
 ## API Endpoints
 
 | Method | Path | Description |
